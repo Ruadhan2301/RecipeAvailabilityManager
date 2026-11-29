@@ -1,802 +1,2849 @@
 {
-    "ingredients":[
-        { "id": "favor_wikelo", "display_name": "Wikelo Favor", "description": "", "is_collective": false },
-        { "id": "scrip_merc", "display_name": "MG Scrip", "description": "", "is_collective": false },
-        { "id": "scrip_council", "display_name": "Council Scrip", "description": "", "is_collective": false },
-        { "id": "drive_asd", "display_name": "ASD Secure Drive", "description": "", "is_collective": false },
-        { "id": "ore_carinite", "display_name": "Carinite", "description": "", "is_collective": false },
-        { "id": "ore_carinite_pure", "display_name": "Carinite (Pure)", "description": "", "is_collective": false },
-        { "id": "ore_jaclium", "display_name": "Jaclium (Ore)", "description": "", "is_collective": false },
-        { "id": "ore_saldynium", "display_name": "Saldynium (Ore)", "description": "", "is_collective": false },
-        { "id": "ore_janalite", "display_name": "Janalite", "description": "", "is_collective": false },
-        { "id": "ore_atlasium", "display_name": "Atlasium", "description": "", "is_collective": false },
-        { "id": "ore_quant", "display_name": "Quantainium", "description": "", "is_collective": false },
-        { "id": "ore_copper", "display_name": "Copper", "description": "", "is_collective": false },
-        { "id": "ore_tungsten", "display_name": "Tungsten", "description": "", "is_collective": false },
-        { "id": "ore_corundum", "display_name": "Corundum", "description": "", "is_collective": false },
-        
-        { "id": "harvestable_valakkar_pearl_aaa", "display_name": "Irradiated Valakkar Pearl (AAA)", "description": "", "is_collective": false },
-        { "id": "harvestable_valakkar_pearl_aa", "display_name": "Irradiated Valakkar Pearl (AA)", "description": "", "is_collective": false },
-        { "id": "harvestable_valakkar_fang_juve", "display_name": "Irradiated Valakkar Fang (Juvenile)", "description": "", "is_collective": false },
-        { "id": "harvestable_valakkar_fang_adult", "display_name": "Irradiated Valakkar Fang (Adult)", "description": "", "is_collective": false },
-        { "id": "harvestable_valakkar_fang_apex", "display_name": "Irradiated Valakkar Fang (Apex)", "description": "", "is_collective": false },
-        { "id": "harvestable_yormandi_scale", "display_name": "Yormandi Scale", "description": "", "is_collective": false },
-        { "id": "harvestable_yormandi_eye", "display_name": "Yormandi Eye", "description": "", "is_collective": false },
-        { "id": "harvestable_yormandi_tongue", "display_name": "Yormandi Tongue", "description": "", "is_collective": false },
-        { "id": "harvestable_kopion_irrad_horn", "display_name": "Irradiated Kopion Horn", "description": "", "is_collective": false },
-        { "id": "harvestable_kopion_tundra_horn", "display_name": "Tundra Kopion Horn", "description": "", "is_collective": false },
-        { "id": "harvestable_quasigrazer_grassland_egg", "display_name": "Grassland Quasi Grazer Egg", "description": "", "is_collective": false },
-        
-        { "id": "weapon_parallax", "display_name": "Parallax Energy Assault Rifle", "description": "", "is_collective": false },
-        { "id": "weapon_prism", "display_name": "Prism Laser Shotgun", "description": "", "is_collective": false },
-        { "id": "weapon_zenith", "display_name": "Zenith Sniper Rifle", "description": "", "is_collective": false },
-        { "id": "weapon_quartz", "display_name": "Quartz Energy SMG", "description": "", "is_collective": false },
-        { "id": "weapon_fresnel", "display_name": "Fresnel Energy LMG", "description": "", "is_collective": false },
-        { "id": "weapon_karna", "display_name": "Karna Rifle", "description": "", "is_collective": false },
-        { "id": "weapon_s71", "display_name": "S71 Rifle", "description": "", "is_collective": false },
-        { "id": "weapon_coda", "display_name": "Coda Pistol", "description": "", "is_collective": false },
-        { "id": "weapon_f55", "display_name": "F55 LMG", "description": "", "is_collective": false },
-        { "id": "weapon_pistol_wowblast_red", "display_name": "WowBlast Desperado Toy Pistol Red", "description": "", "is_collective": false },
-        { "id": "weapon_scourge_railgun", "display_name": "Scourge Railgun", "description": "", "is_collective": false },
-        { "id": "weapon_boomtube", "display_name": "Boomtube Rocket Launcher", "description": "", "is_collective": false },
-
-        { "id": "other_rcmbnt-pwl-1", "display_name": "RCMBNT-PWL-1", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-pwl-2", "display_name": "RCMBNT-PWL-2", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-pwl-3", "display_name": "RCMBNT-PWL-3", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-rgl-1", "display_name": "RCMBNT-RGL-1", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-rgl-2", "display_name": "RCMBNT-RGL-2", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-rgl-3", "display_name": "RCMBNT-RGL-3", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-xtl-1", "display_name": "RCMBNT-XTL-1", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-xtl-2", "display_name": "RCMBNT-XTL-2", "description": "", "is_collective": false },
-        { "id": "other_rcmbnt-xtl-3", "display_name": "RCMBNT-XTL-3", "description": "", "is_collective": false },
-        { "id": "other_advocacy_badge", "display_name": "Advocacy Badge (Replica)", "description": "", "is_collective": false },
-        { "id": "other_medal_tevarin_pristine", "display_name": "Tevarin War Service Marker (Pristine)", "description": "", "is_collective": false },
-        { "id": "other_medal_gov_cart_pristine", "display_name": "Government Cartography Agency Medal (Pristine)", "description": "", "is_collective": false },
-        { "id":"other_medal_6thplatoon_pristine","display_name":"UEE 6th Platoon Medal (Pristine)","description":"","is_collective":false},
-        { "id":"other_polaris_bit","display_name":"Polaris Bit","description":"","is_collective":false},
-        { "id":"other_finley_plushie","display_name":"Finley the Stormwal Large Plushie","description":"","is_collective":false},
-        { "id":"other_picoball","display_name":"Picoball","description":"","is_collective":false},
-        { "id": "other_dchs_01_compboard", "display_name": "DCHS-01 Orbital Positioning Comp-Board", "description": "", "is_collective": false },
-        { "id": "other_dchs_02_compboard", "display_name": "DCHS-02 Orbital Positioning Comp-Board", "description": "", "is_collective": false },
-        { "id": "other_dchs_03_compboard", "display_name": "DCHS-03 Orbital Positioning Comp-Board", "description": "", "is_collective": false },
-        { "id": "other_dchs_04_compboard", "display_name": "DCHS-04 Orbital Positioning Comp-Board", "description": "", "is_collective": false },
-        { "id": "other_dchs_05_compboard", "display_name": "DCHS-05 Orbital Positioning Comp-Board", "description": "", "is_collective": false },
-        { "id": "other_vanduul_plating", "display_name": "Vanduul Plating", "description": "", "is_collective": false },
-        { "id": "other_vanduul_metal", "display_name": "Vanduul Metal", "description":"","is_collective":false},
-        { "id": "other_artefact_fragment_large_pristine", "display_name": "Large Artefact Fragment (Pristine)", "description": "", "is_collective": false },
-        
-        { "id": "armor_helmet_ace", "display_name": "Ace Interceptor Helmet", "description": "", "is_collective": false },
-        { "id": "armor_helmet_xanthule", "display_name": "Xanthule Helmet", "description": "", "is_collective": false },
-        { "id": "armor_suit_xanthule", "display_name": "Xanthule Suit", "description": "", "is_collective": false },
-        { "id": "armor_helmet_xanthule_ascension", "display_name": "Xanthule Ascension Helmet", "description": "", "is_collective": false },
-        { "id": "armor_suit_xanthule_ascension", "display_name": "Xanthule Ascension Suit", "description": "", "is_collective": false },
-        { "id": "armor_helmet_novikov", "display_name": "Novikov Helmet", "description": "", "is_collective": false },
-        { "id": "armor_suit_novikov", "display_name": "Novikov Suit", "description": "", "is_collective": false },
-        { "id": "armor_helmet_venture_white", "display_name": "Venture Helmet White", "description": "", "is_collective": false },
-        { "id": "armor_torso_venture", "display_name": "Venture Core", "description": "", "is_collective": false },
-        { "id": "armor_arms_venture", "display_name": "Venture Arms", "description": "", "is_collective": false },
-        { "id": "armor_legs_venture", "display_name": "Venture Legs", "description": "", "is_collective": false },
-        
-        { "id": "armor_helmet_palatino", "display_name": "Palatino Helmet", "description": "", "is_collective": false },
-        { "id": "armor_torso_palatino", "display_name": "Palatino Core", "description": "", "is_collective": false },
-        { "id": "armor_arms_palatino", "display_name": "Palatino Arms", "description": "", "is_collective": false },
-        { "id": "armor_legs_palatino", "display_name": "Palatino Legs", "description": "", "is_collective": false },
-        { "id": "armor_backpack_palatino", "display_name": "Palatino Backpack", "description": "", "is_collective": false },
-        
-        { "id": "armor_helmet_geist_asd", "display_name": "Geist ASD Helmet", "description": "", "is_collective": false },
-        { "id": "armor_torso_geist_asd", "display_name": "Geist ASD Core", "description": "", "is_collective": false },
-        { "id": "armor_arms_geist_asd", "display_name": "Geist ASD Arms", "description": "", "is_collective": false },
-        { "id": "armor_legs_geist_asd", "display_name": "Geist ASD Legs", "description": "", "is_collective": false },
-        { "id": "armor_backpack_geist_asd", "display_name": "Geist ASD Backpack", "description": "", "is_collective": false },
-        
-        { "id": "armor_helmet_corbel_mire", "display_name": "Corbel Mire Helmet", "description": "", "is_collective": false },
-        { "id": "armor_torso_corbel_mire", "display_name": "Corbel Mire Core", "description": "", "is_collective": false },
-        { "id": "armor_arms_corbel_mire", "display_name": "Corbel Mire Arms", "description": "", "is_collective": false },
-        { "id": "armor_legs_corbel_mire", "display_name": "Corbel Mire Legs", "description": "", "is_collective": false },
-        { "id": "armor_backpack_novikov_mire", "display_name": "Corbel Mire Novikov Backpack", "description": "", "is_collective": false },
-        
-        { "id": "armor_helmet_testudo_turfwar", "display_name": "Testudo Turfwar Helmet", "description": "", "is_collective": false },
-        { "id": "armor_torso_testudo_turfwar", "display_name": "Testudo Turfwar Core", "description": "", "is_collective": false },
-        { "id": "armor_arms_testudo_turfwar", "display_name": "Testudo Turfwar Arms", "description": "", "is_collective": false },
-        { "id": "armor_legs_testudo_turfwar", "display_name": "Testudo Turfwar Legs", "description": "", "is_collective": false },
-        { "id": "armor_backpack_testudo_turfwar", "display_name": "Testudo Turfwar Backpack", "description": "", "is_collective": false },
-
-        { "id": "armor_helmet_adp_mk4_woodland", "display_name": "ADP Mk4 Helmet Woodland", "description": "", "is_collective": false },
-        { "id": "armor_torso_adp_mk4_woodland", "display_name": "ADP Mk4 Core Woodland", "description": "", "is_collective": false },
-        { "id": "armor_arms_adp_mk4_woodland", "display_name": "ADP Mk4 Arms Woodland", "description": "", "is_collective": false },
-        { "id": "armor_legs_adp_mk4_woodland", "display_name": "ADP Mk4 Legs Woodland", "description": "", "is_collective": false },
-        { "id": "armor_backpack_adp_mk4_woodland", "display_name": "ADP Mk4 Backpack Woodland", "description": "", "is_collective": false },
-        
-        { "id": "armor_helmet_antium", "display_name": "Antium Helmet", "description": "", "is_collective": false },
-        { "id": "armor_torso_antium", "display_name": "Antium Core", "description": "", "is_collective": false },
-        { "id": "armor_arms_antium", "display_name": "Antium Arms", "description": "", "is_collective": false },
-        { "id": "armor_legs_antium", "display_name": "Antium Legs", "description": "", "is_collective": false },
-        
-        { "id": "vehicle_atls", "display_name": "Argo ATLS", "description": "", "is_collective": false },
-        { "id": "vehicle_atls_geo", "display_name": "Argo ATLS Geo", "description": "", "is_collective": false },
-        { "id": "vehicle_atls_ikti", "display_name": "Argo ATLS Ikti", "description": "", "is_collective": false },
-        { "id": "vehicle_atls_geo_ikti", "display_name": "Argo ATLS Geo Ikti", "description": "", "is_collective": false },
-        
-        { "id": "vehicle_weap_nn13", "display_name": "NN-13 Cannon", "description": "", "is_collective": false }
-    ],
-    "recipes": [
-     {
-    "id": "wikelo_favor_merc_scrip",
-    "display_name": "Trade Merc Scrip for Favors?",
-    "description": "1x Wikelo Favor for 50x MG Scrip",
-    "tags": ["Scrip","Favor"],
-    "ingredients": [{"ingredient_id":"scrip_merc","quantity":50}]
-  },
-  {    "id": "wikelo_favor_council_scrip",
-    "display_name": "Trade Council Scrip for Favors?",
-    "description": "1x Wikelo Favor for 50x Council Scrip",
-    "tags": ["Scrip","Favor"],
-    "ingredients": [{"ingredient_id":"scrip_council","quantity":50}]
-  },
-  {
-    "id": "wikelo_favor_carinite",
-    "display_name": "Turn Things to Favor",
-    "description": "1x Wikelo Favor for 50x Carinite",
-    "tags": ["Favor","Hathor"],
-    "ingredients": [{"ingredient_id":"ore_carinite","quantity":50}]
-  },
-  {    "id": "wikelo_favor_worm",
-    "display_name": "Trade Worm Parts for Favors?",
-    "description": "1x Wikelo Favor",
-    "tags": ["Favor","Lazarus"],
-    "ingredients": [
-      {"ingredient_id":"harvestable_valakkar_pearl_aa","quantity":12}
-    ]
-  },
-  {
-    "id": "other_polaris_bit",
-    "display_name": "Want Polaris? Need something special.",
-    "description": "1x Polaris Bit for 24scu of Quantainium",
-    "tags": ["Other"],
-    "ingredients": [
-      {"ingredient_id":"ore_quant","quantity":24}
-    ]
-  },
-    
-  {
-    "id" :"weapon_boomtube_clanguard",
-    "display_name":"Curious Weapon",
-    "description":"Boomtube 'Clanguard' Rocket Launcher",
-    "tags": ["Weapon","Intersec","Vanduul"],
-    "ingredients":[
-      {"ingredient_id":"weapon_boomtube","quantity":1},
-      {"ingredient_id":"other_vanduul_plating","quantity":2},
-      {"ingredient_id":"other_vanduul_metal","quantity":2}
-    ]
-  },
-  {    
-    "id": "weapon_parallax_kopion_skull",
-    "display_name": "Fun Kopion Skull Gun", 
-    "description": "1x Parallax 'Fun Kopion Skull' Energy Assault Rifle",
-    "tags": ["Weapon","Paint","Hathor"],
-    "ingredients": [
-      {"ingredient_id":"ore_jaclium","quantity":20},
-      {"ingredient_id":"ore_saldynium","quantity":15},
-      {"ingredient_id":"ore_carinite","quantity":10},
-      {"ingredient_id":"weapon_parallax","quantity":1},
-      {"ingredient_id":"harvestable_kopion_tundra_horn","quantity":20}
-    ]
-  },
-  {    
-    "id": "weapon_parallax_military_skull",
-    "display_name": "Fun Military Skull Gun", 
-    "description": "1x Parallax 'Fun Military Skull' Energy Assault Rifle",
-    "tags": ["Weapon","Paint","Hathor"],
-    "ingredients": [
-      {"ingredient_id":"ore_jaclium","quantity":20},
-      {"ingredient_id":"ore_saldynium","quantity":15},
-      {"ingredient_id":"ore_carinite","quantity":10},
-      {"ingredient_id":"weapon_parallax","quantity":1},
-      {"ingredient_id":"harvestable_valakkar_fang_juve","quantity":20}
-    ]
-  },
-  {    
-    "id": "weapon_prism_rad",
-    "display_name": "Make VOLT shotgun angrier", 
-    "description": "1x Prism 'Irradiated' Laser Shotgun",
-    "tags": ["Weapon","Paint"],
-    "ingredients": [
-      {"ingredient_id":"favor_wikelo","quantity":1},
-      {"ingredient_id":"weapon_prism","quantity":1},
-      {"ingredient_id":"harvestable_valakkar_fang_juve","quantity":10},
-      {"ingredient_id":"harvestable_valakkar_fang_adult","quantity":5}
-    ]
-  },
-  {    
-    "id": "weapon_zenith_snow",
-    "display_name": "Snow Snipe", 
-    "description": "1x Zenith 'Snow Camo' Laser Sniper Rifle",
-    "tags": ["Weapon","Paint","Snow","Onyx"],
-    "ingredients": [
-      {"ingredient_id":"drive_asd","quantity":7},
-      {"ingredient_id":"weapon_zenith","quantity":1}
-    ]
-  },
-  {    
-    "id": "weapon_fresnel_yormandi",
-    "display_name": "Yormandi Gun", 
-    "description": "1x Fresnel 'Yormandi' LMG",
-    "tags": ["Weapon","Paint","Hathor","Onyx","Yormandi"],
-    "ingredients": [
-      {"ingredient_id":"weapon_fresnel","quantity":1},    
-      {"ingredient_id":"harvestable_yormandi_eye","quantity":6},
-      {"ingredient_id":"harvestable_yormandi_tongue","quantity":3}
-    ]
-  },  
-  {
-    "id" :"armor_palatino_test",
-    "display_name":"Test Armor",
-    "description":"Palatino Mark 1 Set",
-    "tags": ["Armor","Paint","Onyx","Yormandi"],
-    "ingredients":[
-      {"ingredient_id":"armor_helmet_palatino","quantity":1},
-      {"ingredient_id":"armor_torso_palatino","quantity":1},
-      {"ingredient_id":"armor_legs_palatino","quantity":1},
-      {"ingredient_id":"armor_arms_palatino","quantity":1},
-      {"ingredient_id":"armor_backpack_palatino","quantity":1},
-      {"ingredient_id":"harvestable_yormandi_eye","quantity":14},
-      {"ingredient_id":"harvestable_yormandi_tongue","quantity":7}
-    ]
-  },
-  {
-    "id" :"armor_geist_snow",
-    "display_name":"Hide Snow Suit",
-    "description":"Geist Snow Camo Set",
-    "tags": ["Armor","Paint","Snow","Onyx"],
-    "ingredients":[
-      {"ingredient_id":"drive_asd","quantity":4},
-      {"ingredient_id":"armor_helmet_geist_asd","quantity":1},
-      {"ingredient_id":"armor_torso_geist_asd","quantity":1},
-      {"ingredient_id":"armor_legs_geist_asd","quantity":1},
-      {"ingredient_id":"armor_arms_geist_asd","quantity":1},
-      {"ingredient_id":"armor_backpack_geist_asd","quantity":1}
-    ]
-  },
-  {
-    "id":"armor_corbel_silver",
-    "display_name":"Shiny Builder Suit",
-    "description":"Corbel Crush Set",
-    "tags": ["Armor","Paint","Onyx"],
-    "ingredients":[
-      {"ingredient_id":"armor_helmet_corbel_mire","quantity":1},
-      {"ingredient_id":"armor_torso_corbel_mire","quantity":1},
-      {"ingredient_id":"armor_legs_corbel_mire","quantity":1},
-      {"ingredient_id":"armor_arms_corbel_mire","quantity":1},
-      {"ingredient_id":"armor_backpack_novikov_mire","quantity":1},
-      {"ingredient_id":"drive_asd","quantity":10},
-      {"ingredient_id":"other_rcmbnt-rgl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-3","quantity":5}
-    ]
-  },
-  {
-    "id" : "armor_testudo_clanguard",
-    "display_name":"Armor with Vanduul",
-    "description":"Testudo 'Clanguard' Set",
-    "tags": ["Armor","Intersec","Vanduul"],
-    "ingredients":[
-      {"ingredient_id":"armor_helmet_testudo_turfwar","quantity":1},
-      {"ingredient_id":"armor_torso_testudo_turfwar","quantity":1},
-      {"ingredient_id":"armor_arms_testudo_turfwar","quantity":1},
-      {"ingredient_id":"armor_legs_testudo_turfwar","quantity":1},
-      {"ingredient_id":"armor_backpack_testudo_turfwar","quantity":1},      
-      {"ingredient_id":"other_vanduul_plating","quantity":15},
-      {"ingredient_id":"other_vanduul_metal","quantity":15}
-    ]
-  },
-  {
-    "id":"armor_ana_endro",
-    "display_name":"Armor with horn and string",
-    "description":"Ana Armor Endro Set",
-    "tags": ["Armor","Paint","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"ore_carinite_pure","quantity":1},
-      {"ingredient_id":"armor_torso_antium","quantity":1},
-      {"ingredient_id":"armor_helmet_antium","quantity":1},
-      {"ingredient_id":"armor_legs_antium","quantity":1},
-      {"ingredient_id":"armor_arms_antium","quantity":1}
-    ]
-  },
-  {
-    "id" :"armor_bokto",
-    "display_name":"Make glowy armor",
-    "description":"Bokto Armor set",
-    "tags": ["Armor","Paint","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":1},
-      {"ingredient_id":"armor_torso_antium","quantity":1},
-      {"ingredient_id":"armor_helmet_antium","quantity":1},
-      {"ingredient_id":"armor_legs_antium","quantity":1},
-      {"ingredient_id":"armor_arms_antium","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_atls_ikti",
-    "display_name":"Make ATLS shoot",
-    "description":"ATLS IKTI",
-    "tags": ["Vehicle","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"vehicle_atls","quantity":1},
-      {"ingredient_id":"favor_wikelo","quantity":2},
-      {"ingredient_id":"harvestable_valakkar_fang_apex","quantity":5},
-      {"ingredient_id":"vehicle_weap_nn13","quantity":2}
-    ]
-  },
-  {
-    "id" :"vehicle_atls_geo_ikti",
-    "display_name":"Make jumpy ATLS shoot",
-    "description":"ATLS GEO IKTI",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"vehicle_atls_geo","quantity":1},
-      {"ingredient_id":"vehicle_atls_ikti","quantity":1},
-      {"ingredient_id":"vehicle_weap_nn13","quantity":2},
-      {"ingredient_id":"favor_wikelo","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_atls_geo_snowland",
-    "display_name":"ATLS Snowland Color",
-    "description":"ATLS GEO 'Snowland'",
-    "tags": ["Vehicle","Paint","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":1},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":1},
-      {"ingredient_id":"vehicle_atls","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_atls_geo_orangeline",
-    "display_name":"ATLS Orange Line",
-    "description":"ATLS GEO 'Orange Line'",
-    "tags": ["Vehicle","Paint"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":1},
-      {"ingredient_id":"ore_quant","quantity":36},
-      {"ingredient_id":"vehicle_atls","quantity":1},
-      {"ingredient_id":"ore_copper","quantity":8},
-      {"ingredient_id":"ore_tungsten","quantity":8},
-      {"ingredient_id":"ore_corundum","quantity":8}
-    ]
-  },
-  {
-    "id" :"vehicle_atls_geo_coolmetal",
-    "display_name":"ATLS Cool Metal Color",
-    "description":"ATLS GEO 'Cool Metal'",
-    "tags": ["Vehicle","Paint","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":1},
-      {"ingredient_id":"ore_carinite_pure","quantity":1},
-      {"ingredient_id":"vehicle_atls","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_nox",
-    "display_name":"Noxy Mod",
-    "description":"Aopoa Nox",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":4}
-    ]
-  },
-  {
-    "id" :"vehicle_pulse",
-    "display_name":"Pulse Plus",
-    "description":"Mirai Pulse",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":4}
-    ]
-  },
-  {
-    "id" :"vehicle_ursa_medivac",
-    "display_name":"Make a Ursa Mod",
-    "description":"Ursa Medivac",
-    "tags": ["Vehicle","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":4},
-      {"ingredient_id":"ore_saldynium","quantity":20},
-      {"ingredient_id":"ore_jaclium","quantity":20}
-    ]
-  },
-  {
-    "id" :"vehicle_golem",
-    "display_name":"Golem Rocks",
-    "description":"Drake Golem",
-    "tags": ["Vehicle","Onyx"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":2},
-      {"ingredient_id":"drive_asd","quantity":15}
-    ]
-  },
-  {
-    "id" :"vehicle_intrepid",
-    "display_name":"Upgrade Intrepid",
-    "description":"Crusader Intrepid",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"other_medal_gov_cart_pristine","quantity":1},
-      {"ingredient_id":"favor_wikelo","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_fortune",
-    "display_name":"Fortune ship for you",
-    "description":"Misc Fortune",
-    "tags": ["Vehicle","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":3},
-      {"ingredient_id":"ore_carinite_pure","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_spirit_c1",
-    "display_name":"Spirit cargo mod",
-    "description":"Crusader C1 Spirit",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":8},
-      {"ingredient_id":"other_medal_tevarin_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_zeus_es",
-    "display_name":"Zeus Special",
-    "description":"Zeus Mk2 ES",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":10},
-      {"ingredient_id":"other_medal_6thplatoon_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_zeus_cl",
-    "display_name":"Zeus Cargo Special",
-    "description":"Zeus Mk2 CL",
-    "tags": ["Vehicle","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":20},
-      {"ingredient_id":"ore_carinite","quantity":15},
-      {"ingredient_id":"armor_helmet_ace","quantity":10},
-      {"ingredient_id":"ore_carinite_pure","quantity":2}
-    ]
-  },
-  {
-    "id" :"vehicle_starlancer_max",
-    "display_name":"More than a max",
-    "description":"Starlancer Max",
-    "tags": ["Vehicle","Hathor","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":30},
-      {"ingredient_id":"armor_helmet_ace","quantity":10},
-      {"ingredient_id":"ore_carinite_pure","quantity":3},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_constellation_taurus",
-    "display_name":"Want Taurus ship",
-    "description":"Constellation Taurus",
-    "tags": ["Vehicle","Hathor","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":30},
-      {"ingredient_id":"ore_carinite_pure","quantity":3},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":3},
-      {"ingredient_id":"other_medal_gov_cart_pristine","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_sabre_peregrine",
-    "display_name":"Peregrine Wikelo Mod",
-    "description":"Sabre Peregrine",
-    "tags": ["Vehicle","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":4},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_sabre_firebird",
-    "display_name":"Firebird Mod",
-    "description":"Sabre Firebird",
-    "tags": ["Vehicle","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":15},
-      {"ingredient_id":"other_medal_gov_cart_pristine","quantity":1},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":4},
-      {"ingredient_id":"armor_helmet_ace","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_scorpius",
-    "display_name":"Build a Mod Scorpius",
-    "description":"RSI Scorpius",
-    "tags": ["Vehicle","Contested Zones","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":15},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":4},
-      {"ingredient_id":"other_medal_tevarin_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_hornet_super",
-    "display_name":"Wikelo Navy F7",
-    "description":"F7C-M Super Hornet Mk II",
-    "tags": ["Vehicle","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":16},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":3},
-      {"ingredient_id":"armor_helmet_ace","quantity":5},
-      {"ingredient_id":"other_medal_gov_cart_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_guardian_qi",
-    "display_name":"Guardian take down ship",
-    "description":"Guardian QI",
-    "tags": ["Vehicle","Lazarus","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":25},
-      {"ingredient_id":"harvestable_valakkar_pearl_aa","quantity":15},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":15},
-      {"ingredient_id":"other_medal_6thplatoon_pristine","quantity":2}
-    ]
-  },
-  {
-    "id" :"vehicle_guardian_mx",
-    "display_name":"Guardian Wik-X",
-    "description":"Guardian MX",
-    "tags": ["Vehicle","Intersec","Vanduul"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":25},
-      {"ingredient_id":"armor_helmet_ace","quantity":15},
-      {"ingredient_id":"other_artefact_fragment_large_pristine","quantity":2},
-      {"ingredient_id":"other_vanduul_plating","quantity":30},
-      {"ingredient_id":"other_vanduul_metal","quantity":30}
-    ]
-  },
-  {
-    "id" :"vehicle_f8c_military",
-    "display_name":"F8 War Mod",
-    "description":"F8C Lightning (Military Spec)",
-    "tags": ["Vehicle","Hathor","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":40},
-      {"ingredient_id":"ore_carinite_pure","quantity":4},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":4},
-      {"ingredient_id":"other_medal_tevarin_pristine","quantity":4}
-    ]
-  },
-  {
-    "id" :"vehicle_f8c_stealth",
-    "display_name":"Sneaky Stabber",
-    "description":"F8C Lightning (Stealth Spec)",
-    "tags": ["Vehicle","Hathor","Lazarus","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":40},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":15},
-      {"ingredient_id":"ore_carinite_pure","quantity":3},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_terrapin_medivac",
-    "display_name":"What is Terrapin?",
-    "description":"Anvil Terrapin Medic",
-    "tags": ["Vehicle","Onyx"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":15},
-      {"ingredient_id":"drive_asd","quantity":10},
-      {"ingredient_id":"other_medal_tevarin_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_starlancer_tac",
-    "display_name":"New Move Big Starlancer Ship",
-    "description":"Misc Starlancer Tac",
-    "tags": ["Vehicle","Onyx","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":50},
-      {"ingredient_id":"armor_helmet_ace","quantity":15},
-      {"ingredient_id":"drive_asd","quantity":30},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":3},
-      {"ingredient_id":"other_medal_tevarin_pristine","quantity":3},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":3},
-      {"ingredient_id":"ore_carinite_pure","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_ares_inferno",
-    "display_name":"Starfighter Inferno Special",
-    "description":"Crusader Ares Inferno",
-    "tags": ["Vehicle","Onyx","Yormandi"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":10},
-      {"ingredient_id":"harvestable_yormandi_tongue","quantity":5},
-      {"ingredient_id":"armor_helmet_ace","quantity":5},
-      {"ingredient_id":"other_medal_6thplatoon_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_ares_ion",
-    "display_name":"Sneaky Starfighter Ion",
-    "description":"Crusader Ares Ion",
-    "tags": ["Vehicle","Onyx","Yormandi"],
-    "ingredients":[      
-      {"ingredient_id":"favor_wikelo","quantity":10},
-      {"ingredient_id":"harvestable_yormandi_eye","quantity":10},
-      {"ingredient_id":"armor_helmet_ace","quantity":10},
-      {"ingredient_id":"other_medal_tevarin_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_prowler_utility",
-    "display_name":"Prowler More Utility",
-    "description":"Prowler Utility",
-    "tags": ["Vehicle","Onyx","Lazarus","Hathor","Yormandi"],
-    "ingredients":[      
-      {"ingredient_id":"favor_wikelo","quantity":40},
-      {"ingredient_id":"harvestable_yormandi_eye","quantity":20},
-      {"ingredient_id":"harvestable_yormandi_tongue","quantity":10},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":3},
-      {"ingredient_id":"ore_carinite_pure","quantity":3}
-    ]
-  },
-  {
-    "id" :"vehicle_starlifter_a2",
-    "display_name":"Starlifter A2 War Mod",
-    "description":"A2 Hercules Starlifter",
-    "tags": ["Vehicle","Onyx","Lazarus","Hathor","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":50},
-      {"ingredient_id":"other_polaris_bit","quantity":20},
-      {"ingredient_id":"scrip_merc","quantity":20},
-      {"ingredient_id":"drive_asd","quantity":6},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":6},
-      {"ingredient_id": "other_medal_tevarin_pristine", "quantity": 6},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":6},
-      {"ingredient_id":"ore_carinite_pure","quantity":6}
-    ]
-  },
-  {
-    "id" :"vehicle_meteor",
-    "display_name":"RSI Meteor Mod",
-    "description":"RSI Meteor",
-    "tags": ["Vehicle","Intersec","Vanduul"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":10},
-      {"ingredient_id":"armor_helmet_ace","quantity":5},
-      {"ingredient_id":"other_artefact_fragment_large_pristine","quantity":1},
-      {"ingredient_id":"other_vanduul_plating","quantity":10},
-      {"ingredient_id":"other_vanduul_metal","quantity":10}
-    ]
-  },
-  {
-    "id" :"vehicle_polaris",
-    "display_name":"New Make Polaris, Short Time Deal",
-    "description":"Wikelo Polaris",
-    "tags": ["Vehicle","Onyx","Lazarus","Hathor","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":50},
-      {"ingredient_id":"other_polaris_bit","quantity":15},
-      {"ingredient_id":"drive_asd","quantity":15},
-      {"ingredient_id":"other_rcmbnt-pwl-1","quantity":1},
-      {"ingredient_id":"other_rcmbnt-pwl-2","quantity":1},
-      {"ingredient_id":"other_rcmbnt-pwl-3","quantity":1},
-      {"ingredient_id":"other_rcmbnt-rgl-1","quantity":1},
-      {"ingredient_id":"other_rcmbnt-rgl-2","quantity":1},
-      {"ingredient_id":"other_rcmbnt-rgl-3","quantity":1},
-      {"ingredient_id":"other_rcmbnt-xtl-1","quantity":1},
-      {"ingredient_id":"other_rcmbnt-xtl-2","quantity":1},
-      {"ingredient_id":"other_rcmbnt-xtl-3","quantity":1},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":10},
-      {"ingredient_id":"ore_carinite","quantity":20},
-      {"ingredient_id":"harvestable_valakkar_fang_apex","quantity":20},
-      {"ingredient_id":"scrip_merc","quantity":20},
-      {"ingredient_id":"armor_helmet_ace","quantity":15},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":15},
-      {"ingredient_id":"other_medal_6thplatoon_pristine","quantity":15},
-      {"ingredient_id":"ore_carinite_pure","quantity":15}
-    ]
-  },
-  {
-    "id" :"vehicle_asgard",
-    "display_name":"Asgard Fight Mod",
-    "description":"Wikelo Asgard",
-    "tags": ["Vehicle","Onyx"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":50},
-      {"ingredient_id":"drive_asd","quantity":3},
-      {"ingredient_id":"other_rcmbnt-pwl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-pwl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-pwl-3","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-3","quantity":5},
-      {"ingredient_id":"other_rcmbnt-xtl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-xtl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-xtl-3","quantity":5}
-    ]
-  },
-  {
-    "id" :"vehicle_wolf",
-    "display_name":"Where wolf? Here wolf",
-    "description":"Wikelo L-21 Wolf",
-    "tags": ["Vehicle","Vanduul"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":10},
-      {"ingredient_id":"other_vanduul_metal","quantity":10},
-      {"ingredient_id":"other_vanduul_plating","quantity":10},
-      {"ingredient_id":"other_artefact_fragment_large_pristine","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_raft",
-    "display_name":"Ready for Raft?",
-    "description":"Wikelo Raft",
-    "tags": ["Vehicle","Lazarus"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":8},
-      {"ingredient_id":"harvestable_valakkar_fang_adult","quantity":10},
-      {"ingredient_id":"harvestable_valakkar_fang_juve","quantity":20},
-      {"ingredient_id":"harvestable_kopion_irrad_horn","quantity":5},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_prospector",
-    "display_name":"Prospects look good",
-    "description":"Wikelo Prospector",
-    "tags": ["Vehicle","Hathor"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":6},
-      {"ingredient_id":"ore_carinite","quantity":20},
-      {"ingredient_id":"ore_saldynium","quantity":30},
-      {"ingredient_id":"ore_jaclium","quantity":40},
-      {"ingredient_id":"ore_carinite_pure","quantity":1}
-    ]
-  },
-  {
-    "id" :"vehicle_idris",
-    "display_name":"Idris-P",
-    "description":"Wikelo Idris-P - Requires 999 Reputation",
-    "tags": ["Vehicle","Onyx","Lazarus","Hathor","Contested Zones"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":50},
-      {"ingredient_id":"other_polaris_bit","quantity":50},
-      {"ingredient_id":"other_dchs_05_compboard","quantity":50},
-      {"ingredient_id":"ore_carinite","quantity":50},
-      {"ingredient_id":"harvestable_valakkar_fang_apex","quantity":50},
-      {"ingredient_id":"scrip_merc","quantity":50},
-      {"ingredient_id":"armor_helmet_ace","quantity":50},
-      {"ingredient_id":"harvestable_valakkar_pearl_aaa","quantity":30},
-      {"ingredient_id":"other_medal_6thplatoon_pristine","quantity":30},
-      {"ingredient_id":"drive_asd","quantity":30},
-      {"ingredient_id":"ore_carinite_pure","quantity":30},
-      {"ingredient_id":"other_rcmbnt-pwl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-pwl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-pwl-3","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-rgl-3","quantity":5},
-      {"ingredient_id":"other_rcmbnt-xtl-1","quantity":5},
-      {"ingredient_id":"other_rcmbnt-xtl-2","quantity":5},
-      {"ingredient_id":"other_rcmbnt-xtl-3","quantity":5}
-    ]
-  },
-  {
-    "id" :"vehicle_wolf-mil",
-    "display_name":"Most Special Wolf",
-    "description":"Wikelo L-21 Wolf Military + Antium Midnight Set + Fresnel 'Deepwater' Energy LMG - Requires 340 reputation",
-    "tags": ["Vehicle"],
-    "ingredients":[
-      {"ingredient_id":"favor_wikelo","quantity":5}
-    ]
-  }
+  "ingredients": [
+    {
+      "id": "favor_wikelo",
+      "display_name": "Wikelo Favor",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "scrip_merc",
+      "display_name": "MG Scrip",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "scrip_council",
+      "display_name": "Council Scrip",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "drive_asd",
+      "display_name": "ASD Secure Drive",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_carinite",
+      "display_name": "Carinite",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_carinite_pure",
+      "display_name": "Carinite (Pure)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_jaclium",
+      "display_name": "Jaclium (Ore)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_saldynium",
+      "display_name": "Saldynium (Ore)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_janalite",
+      "display_name": "Janalite",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_atlasium",
+      "display_name": "Atlasium",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_quant",
+      "display_name": "Quantainium",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_copper",
+      "display_name": "Copper",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_tungsten",
+      "display_name": "Tungsten",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_corundum",
+      "display_name": "Corundum",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_valakkar_pearl_aaa",
+      "display_name": "Irradiated Valakkar Pearl (AAA)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_valakkar_pearl_aa",
+      "display_name": "Irradiated Valakkar Pearl (AA)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_valakkar_fang_juve",
+      "display_name": "Irradiated Valakkar Fang (Juvenile)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_valakkar_fang_adult",
+      "display_name": "Irradiated Valakkar Fang (Adult)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_valakkar_fang_apex",
+      "display_name": "Irradiated Valakkar Fang (Apex)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_yormandi_scale",
+      "display_name": "Yormandi Scale",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_yormandi_eye",
+      "display_name": "Yormandi Eye",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_yormandi_tongue",
+      "display_name": "Yormandi Tongue",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_kopion_irrad_horn",
+      "display_name": "Irradiated Kopion Horn",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_kopion_tundra_horn",
+      "display_name": "Tundra Kopion Horn",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_quasigrazer_grassland_egg",
+      "display_name": "Grassland Quasi Grazer Egg",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_parallax",
+      "display_name": "Parallax Energy Assault Rifle",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_prism",
+      "display_name": "Prism Laser Shotgun",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_zenith",
+      "display_name": "Zenith Sniper Rifle",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_quartz",
+      "display_name": "Quartz Energy SMG",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_fresnel",
+      "display_name": "Fresnel Energy LMG",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_karna",
+      "display_name": "Karna Rifle",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_s71",
+      "display_name": "S71 Rifle",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_coda",
+      "display_name": "Coda Pistol",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_f55",
+      "display_name": "F55 LMG",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_pistol_wowblast_red",
+      "display_name": "WowBlast Desperado Toy Pistol Red",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_scourge_railgun",
+      "display_name": "Scourge Railgun",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_boomtube",
+      "display_name": "Boomtube Rocket Launcher",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-pwl-1",
+      "display_name": "RCMBNT-PWL-1",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-pwl-2",
+      "display_name": "RCMBNT-PWL-2",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-pwl-3",
+      "display_name": "RCMBNT-PWL-3",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-rgl-1",
+      "display_name": "RCMBNT-RGL-1",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-rgl-2",
+      "display_name": "RCMBNT-RGL-2",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-rgl-3",
+      "display_name": "RCMBNT-RGL-3",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-xtl-1",
+      "display_name": "RCMBNT-XTL-1",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-xtl-2",
+      "display_name": "RCMBNT-XTL-2",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_rcmbnt-xtl-3",
+      "display_name": "RCMBNT-XTL-3",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_advocacy_badge",
+      "display_name": "Advocacy Badge (Replica)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_medal_tevarin_pristine",
+      "display_name": "Tevarin War Service Marker (Pristine)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_medal_gov_cart_pristine",
+      "display_name": "Government Cartography Agency Medal (Pristine)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_medal_6thplatoon_pristine",
+      "display_name": "UEE 6th Platoon Medal (Pristine)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_polaris_bit",
+      "display_name": "Polaris Bit",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_finley_plushie",
+      "display_name": "Finley the Stormwal Large Plushie",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_picoball",
+      "display_name": "Picoball",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_dchs_01_compboard",
+      "display_name": "DCHS-01 Orbital Positioning Comp-Board",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_dchs_02_compboard",
+      "display_name": "DCHS-02 Orbital Positioning Comp-Board",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_dchs_03_compboard",
+      "display_name": "DCHS-03 Orbital Positioning Comp-Board",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_dchs_04_compboard",
+      "display_name": "DCHS-04 Orbital Positioning Comp-Board",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_dchs_05_compboard",
+      "display_name": "DCHS-05 Orbital Positioning Comp-Board",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_vanduul_plating",
+      "display_name": "Vanduul Plating",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_vanduul_metal",
+      "display_name": "Vanduul Metal",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_artefact_fragment_large_pristine",
+      "display_name": "Large Artefact Fragment (Pristine)",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_ace",
+      "display_name": "Ace Interceptor Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_xanthule",
+      "display_name": "Xanthule Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_suit_xanthule",
+      "display_name": "Xanthule Suit",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_xanthule_ascension",
+      "display_name": "Xanthule Ascension Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_suit_xanthule_ascension",
+      "display_name": "Xanthule Ascension Suit",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_novikov",
+      "display_name": "Novikov Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_suit_novikov",
+      "display_name": "Novikov Suit",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_venture_white",
+      "display_name": "Venture Helmet White",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_venture",
+      "display_name": "Venture Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_venture",
+      "display_name": "Venture Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_venture",
+      "display_name": "Venture Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_palatino",
+      "display_name": "Palatino Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_palatino",
+      "display_name": "Palatino Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_palatino",
+      "display_name": "Palatino Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_palatino",
+      "display_name": "Palatino Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_palatino",
+      "display_name": "Palatino Backpack",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_geist_asd",
+      "display_name": "Geist ASD Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_geist_asd",
+      "display_name": "Geist ASD Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_geist_asd",
+      "display_name": "Geist ASD Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_geist_asd",
+      "display_name": "Geist ASD Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_geist_asd",
+      "display_name": "Geist ASD Backpack",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_corbel_mire",
+      "display_name": "Corbel Mire Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_corbel_mire",
+      "display_name": "Corbel Mire Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_corbel_mire",
+      "display_name": "Corbel Mire Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_corbel_mire",
+      "display_name": "Corbel Mire Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_novikov_mire",
+      "display_name": "Corbel Mire Novikov Backpack",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_testudo_turfwar",
+      "display_name": "Testudo Turfwar Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_testudo_turfwar",
+      "display_name": "Testudo Turfwar Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_testudo_turfwar",
+      "display_name": "Testudo Turfwar Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_testudo_turfwar",
+      "display_name": "Testudo Turfwar Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_testudo_turfwar",
+      "display_name": "Testudo Turfwar Backpack",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_adp_mk4_woodland",
+      "display_name": "ADP Mk4 Helmet Woodland",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_adp_mk4_woodland",
+      "display_name": "ADP Mk4 Core Woodland",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_adp_mk4_woodland",
+      "display_name": "ADP Mk4 Arms Woodland",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_adp_mk4_woodland",
+      "display_name": "ADP Mk4 Legs Woodland",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_adp_mk4_woodland",
+      "display_name": "ADP Mk4 Backpack Woodland",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_antium",
+      "display_name": "Antium Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_antium",
+      "display_name": "Antium Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_antium",
+      "display_name": "Antium Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_antium",
+      "display_name": "Antium Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "vehicle_atls",
+      "display_name": "Argo ATLS",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "vehicle_atls_geo",
+      "display_name": "Argo ATLS Geo",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "vehicle_atls_ikti",
+      "display_name": "Argo ATLS Ikti",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "vehicle_atls_geo_ikti",
+      "display_name": "Argo ATLS Geo Ikti",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "vehicle_weap_nn13",
+      "display_name": "NN-13 Cannon",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_sadaryx",
+      "display_name": "Sadaryx",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "ore_savrilium",
+      "display_name": "Savrilium",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "harvestable_bluemoon_fungus",
+      "display_name": "Bluemoon Fungus",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "food_berry_blend_smoothie",
+      "display_name": "Berry Blend Smoothie",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "food_ermer_ice_cream",
+      "display_name": "Ermer Family Farms Fat Free Ice Cream",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_tripledown",
+      "display_name": "Tripledown Pistol",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_r97",
+      "display_name": "R97 Shotgun",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_vendetta",
+      "display_name": "Vendetta HMG",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "weapon_killshot",
+      "display_name": "Killshot Rifle",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_expired_quant_canister",
+      "display_name": "Expired Quantanium Fuel Canister",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_metamaterial_test_146",
+      "display_name": "Metamaterial Test #146",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "other_metamaterial_test_152",
+      "display_name": "Metamaterial Test #152",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_strata",
+      "display_name": "Strata Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_strata",
+      "display_name": "Strata Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_strata",
+      "display_name": "Strata Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_strata",
+      "display_name": "Strata Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_strata",
+      "display_name": "Strata Backpack",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_bul_h4",
+      "display_name": "BUL-H4 Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_bul_h4",
+      "display_name": "BUL-H4 Armor",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_h4_pbf",
+      "display_name": "H4-PBF Ammo Carrier",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_monolith",
+      "display_name": "Monolith Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_monolith",
+      "display_name": "Monolith Armor Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_monolith",
+      "display_name": "Monolith Armor Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_monolith",
+      "display_name": "Monolith Armor Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_monolith",
+      "display_name": "Monolith Backpack",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_monde",
+      "display_name": "Monde Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_torso_monde",
+      "display_name": "Monde Core",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_arms_monde",
+      "display_name": "Monde Arms",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_legs_monde",
+      "display_name": "Monde Legs",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_backpack_warden_monde",
+      "display_name": "Warden Backpack Monde",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_helmet_tailwind",
+      "display_name": "Tailwind Flight Helmet",
+      "description": "",
+      "is_collective": false
+    },
+    {
+      "id": "armor_suit_tailwind",
+      "display_name": "Tailwind Flight Suit",
+      "description": "",
+      "is_collective": false
+    }
+  ],
+  "recipes": [
+    {
+      "id": "wikelo_favor_merc_scrip",
+      "display_name": "Trade Merc Scrip for Favors?",
+      "description": "1x Wikelo Favor for 50x MG Scrip",
+      "tags": [
+        "Scrip",
+        "Favor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "scrip_merc",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "id": "wikelo_favor_council_scrip",
+      "display_name": "Trade Council Scrip for Favors?",
+      "description": "1x Wikelo Favor for 50x Council Scrip",
+      "tags": [
+        "Scrip",
+        "Favor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "scrip_council",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "id": "wikelo_favor_carinite",
+      "display_name": "Turn Things to Favor",
+      "description": "1x Wikelo Favor for 50x Carinite",
+      "tags": [
+        "Favor",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "id": "wikelo_favor_worm",
+      "display_name": "Trade Worm Parts for Favors?",
+      "description": "1x Wikelo Favor",
+      "tags": [
+        "Favor",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aa",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "id": "other_polaris_bit",
+      "display_name": "Want Polaris? Need something special.",
+      "description": "1x Polaris Bit for 24scu of Quantainium",
+      "tags": [
+        "Other"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ore_quant",
+          "quantity": 24
+        }
+      ]
+    },
+    {
+      "id": "weapon_boomtube_clanguard",
+      "display_name": "Curious Weapon",
+      "description": "Boomtube 'Clanguard' Rocket Launcher",
+      "tags": [
+        "Weapon",
+        "Intersec",
+        "Vanduul"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "weapon_boomtube",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_vanduul_plating",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "weapon_parallax_kopion_skull",
+      "display_name": "Fun Kopion Skull Gun",
+      "description": "1x Parallax 'Fun Kopion Skull' Energy Assault Rifle",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ore_jaclium",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ore_saldynium",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "weapon_parallax",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "harvestable_kopion_tundra_horn",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "weapon_parallax_military_skull",
+      "display_name": "Fun Military Skull Gun",
+      "description": "1x Parallax 'Fun Military Skull' Energy Assault Rifle",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ore_jaclium",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ore_saldynium",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "weapon_parallax",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_juve",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "weapon_prism_rad",
+      "display_name": "Make VOLT shotgun angrier",
+      "description": "1x Prism 'Irradiated' Laser Shotgun",
+      "tags": [
+        "Weapon",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "weapon_prism",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_juve",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_adult",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "weapon_zenith_snow",
+      "display_name": "Snow Snipe",
+      "description": "1x Zenith 'Snow Camo' Laser Sniper Rifle",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Snow",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 7
+        },
+        {
+          "ingredient_id": "weapon_zenith",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "weapon_fresnel_yormandi",
+      "display_name": "Yormandi Gun",
+      "description": "1x Fresnel 'Yormandi' LMG",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Hathor",
+        "Onyx",
+        "Yormandi"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "weapon_fresnel",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_eye",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_tongue",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "armor_palatino_test",
+      "display_name": "Test Armor",
+      "description": "Palatino Mark 1 Set",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Onyx",
+        "Yormandi"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "armor_helmet_palatino",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_palatino",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_palatino",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_palatino",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_palatino",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_eye",
+          "quantity": 14
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_tongue",
+          "quantity": 7
+        }
+      ]
+    },
+    {
+      "id": "armor_geist_snow",
+      "display_name": "Hide Snow Suit",
+      "description": "Geist Snow Camo Set",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Snow",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "armor_helmet_geist_asd",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_geist_asd",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_geist_asd",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_geist_asd",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_geist_asd",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "armor_corbel_silver",
+      "display_name": "Shiny Builder Suit",
+      "description": "Corbel Crush Set",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "armor_helmet_corbel_mire",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_corbel_mire",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_corbel_mire",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_corbel_mire",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_novikov_mire",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-1",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-2",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-3",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "armor_testudo_clanguard",
+      "display_name": "Armor with Vanduul",
+      "description": "Testudo 'Clanguard' Set",
+      "tags": [
+        "Armor",
+        "Intersec",
+        "Vanduul"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "armor_helmet_testudo_turfwar",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_testudo_turfwar",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_testudo_turfwar",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_testudo_turfwar",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_testudo_turfwar",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_vanduul_plating",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "armor_ana_endro",
+      "display_name": "Armor with horn and string",
+      "description": "Ana Armor Endro Set",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_antium",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_helmet_antium",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_antium",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_antium",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "armor_bokto",
+      "display_name": "Make glowy armor",
+      "description": "Bokto Armor set",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_antium",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_helmet_antium",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_antium",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_antium",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_atls_ikti",
+      "display_name": "Make ATLS shoot",
+      "description": "ATLS IKTI",
+      "tags": [
+        "Vehicle",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "vehicle_atls",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_apex",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "vehicle_weap_nn13",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "vehicle_atls_geo_ikti",
+      "display_name": "Make jumpy ATLS shoot",
+      "description": "ATLS GEO IKTI",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "vehicle_atls",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "vehicle_weap_nn13",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_apex",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "ore_quant",
+          "quantity": 36
+        }
+      ]
+    },
+    {
+      "id": "vehicle_atls_geo_snowland",
+      "display_name": "ATLS Snowland Color",
+      "description": "ATLS GEO 'Snowland'",
+      "tags": [
+        "Vehicle",
+        "Paint",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "vehicle_atls",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_atls_geo_orangeline",
+      "display_name": "ATLS Orange Line",
+      "description": "ATLS GEO 'Orange Line'",
+      "tags": [
+        "Vehicle",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "ore_quant",
+          "quantity": 36
+        },
+        {
+          "ingredient_id": "vehicle_atls",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "ore_copper",
+          "quantity": 8
+        },
+        {
+          "ingredient_id": "ore_tungsten",
+          "quantity": 8
+        },
+        {
+          "ingredient_id": "ore_corundum",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": "vehicle_atls_geo_coolmetal",
+      "display_name": "ATLS Cool Metal Color",
+      "description": "ATLS GEO 'Cool Metal'",
+      "tags": [
+        "Vehicle",
+        "Paint",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "vehicle_atls",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_nox",
+      "display_name": "Noxy Mod",
+      "description": "Aopoa Nox",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "vehicle_pulse",
+      "display_name": "Pulse Plus",
+      "description": "Mirai Pulse",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "vehicle_ursa_medivac",
+      "display_name": "Make a Ursa Mod",
+      "description": "Ursa Medivac",
+      "tags": [
+        "Vehicle",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "ore_saldynium",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ore_jaclium",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "vehicle_golem",
+      "display_name": "Golem Rocks",
+      "description": "Drake Golem",
+      "tags": [
+        "Vehicle",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "vehicle_intrepid",
+      "display_name": "Upgrade Intrepid",
+      "description": "Crusader Intrepid",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "other_medal_gov_cart_pristine",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_fortune",
+      "display_name": "Fortune ship for you",
+      "description": "Misc Fortune",
+      "tags": [
+        "Vehicle",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_spirit_c1",
+      "display_name": "Spirit cargo mod",
+      "description": "Crusader C1 Spirit",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 8
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_zeus_es",
+      "display_name": "Zeus Special",
+      "description": "Zeus Mk2 ES",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_medal_6thplatoon_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_zeus_cl",
+      "display_name": "Zeus Cargo Special",
+      "description": "Zeus Mk2 CL",
+      "tags": [
+        "Vehicle",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "vehicle_starlancer_max",
+      "display_name": "More than a max",
+      "description": "Starlancer Max",
+      "tags": [
+        "Vehicle",
+        "Hathor",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_constellation_taurus",
+      "display_name": "Want Taurus ship",
+      "description": "Constellation Taurus",
+      "tags": [
+        "Vehicle",
+        "Hathor",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "other_medal_gov_cart_pristine",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_sabre_peregrine",
+      "display_name": "Peregrine Wikelo Mod",
+      "description": "Sabre Peregrine",
+      "tags": [
+        "Vehicle",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_sabre_firebird",
+      "display_name": "Firebird Mod",
+      "description": "Sabre Firebird",
+      "tags": [
+        "Vehicle",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_medal_gov_cart_pristine",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_scorpius",
+      "display_name": "Build a Mod Scorpius",
+      "description": "RSI Scorpius",
+      "tags": [
+        "Vehicle",
+        "Contested Zones",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_hornet_super",
+      "display_name": "Wikelo Navy F7",
+      "description": "F7C-M Super Hornet Mk II",
+      "tags": [
+        "Vehicle",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 16
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_medal_gov_cart_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_guardian_qi",
+      "display_name": "Guardian take down ship",
+      "description": "Guardian QI",
+      "tags": [
+        "Vehicle",
+        "Lazarus",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 25
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aa",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_medal_6thplatoon_pristine",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "vehicle_guardian_mx",
+      "display_name": "Guardian Wik-X",
+      "description": "Guardian MX",
+      "tags": [
+        "Vehicle",
+        "Intersec",
+        "Vanduul"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 25
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_artefact_fragment_large_pristine",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "other_vanduul_plating",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "id": "vehicle_f8c_military",
+      "display_name": "F8 War Mod",
+      "description": "F8C Lightning (Military Spec)",
+      "tags": [
+        "Vehicle",
+        "Hathor",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 40
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "vehicle_f8c_stealth",
+      "display_name": "Sneaky Stabber",
+      "description": "F8C Lightning (Stealth Spec)",
+      "tags": [
+        "Vehicle",
+        "Hathor",
+        "Lazarus",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 40
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_terrapin_medivac",
+      "display_name": "What is Terrapin?",
+      "description": "Anvil Terrapin Medic",
+      "tags": [
+        "Vehicle",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_starlancer_tac",
+      "display_name": "New Move Big Starlancer Ship",
+      "description": "Misc Starlancer Tac",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_ares_inferno",
+      "display_name": "Starfighter Inferno Special",
+      "description": "Crusader Ares Inferno",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Yormandi"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_tongue",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_medal_6thplatoon_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_ares_ion",
+      "display_name": "Sneaky Starfighter Ion",
+      "description": "Crusader Ares Ion",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Yormandi"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_eye",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_prowler_utility",
+      "display_name": "Prowler More Utility",
+      "description": "Prowler Utility",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Lazarus",
+        "Hathor",
+        "Yormandi"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 40
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_eye",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "harvestable_yormandi_tongue",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "vehicle_starlifter_a2",
+      "display_name": "Starlifter A2 War Mod",
+      "description": "A2 Hercules Starlifter",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Lazarus",
+        "Hathor",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "other_polaris_bit",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "scrip_merc",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "vehicle_meteor",
+      "display_name": "RSI Meteor Mod",
+      "description": "RSI Meteor",
+      "tags": [
+        "Vehicle",
+        "Intersec",
+        "Vanduul"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_artefact_fragment_large_pristine",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_vanduul_plating",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "vehicle_polaris",
+      "display_name": "New Make Polaris, Short Time Deal",
+      "description": "Wikelo Polaris",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Lazarus",
+        "Hathor",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "other_polaris_bit",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-1",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-2",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-3",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-1",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-2",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-3",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-1",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-2",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-3",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_apex",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "scrip_merc",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "other_medal_6thplatoon_pristine",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "vehicle_asgard",
+      "display_name": "Asgard Fight Mod",
+      "description": "Wikelo Asgard",
+      "tags": [
+        "Vehicle",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-1",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-2",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-3",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-1",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-2",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-3",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-1",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-2",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-3",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "vehicle_wolf",
+      "display_name": "Where wolf? Here wolf",
+      "description": "Wikelo L-21 Wolf",
+      "tags": [
+        "Vehicle",
+        "Vanduul"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_vanduul_plating",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_artefact_fragment_large_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_raft",
+      "display_name": "Ready for Raft?",
+      "description": "Wikelo Raft",
+      "tags": [
+        "Vehicle",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 8
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_adult",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_juve",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "harvestable_kopion_irrad_horn",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_prospector",
+      "display_name": "Prospects look good",
+      "description": "Wikelo Prospector",
+      "tags": [
+        "Vehicle",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ore_saldynium",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "ore_jaclium",
+          "quantity": 40
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_idris",
+      "display_name": "Special Idris For Killing",
+      "description": "Aegis Idris-P Wikelo War Special - Requires Very Best Customer (659 Reputation)",
+      "tags": [
+        "Vehicle",
+        "Onyx",
+        "Lazarus",
+        "Hathor",
+        "Contested Zones"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "other_polaris_bit",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "other_dchs_05_compboard",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_fang_apex",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "scrip_merc",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 50
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aaa",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "other_medal_6thplatoon_pristine",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "drive_asd",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "ore_carinite_pure",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-1",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-2",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-3",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-1",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-2",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-rgl-3",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-1",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-2",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "other_rcmbnt-xtl-3",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "vehicle_wolf-mil",
+      "display_name": "Most Special Wolf",
+      "description": "Kruger L-21 Wolf Wikelo War Special + Antium Midnight Sun Set + Fresnel 'Deepwater' Energy LMG - Requires Very Good Customer (340 Reputation)",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "weapon_f55_shadowflux",
+      "display_name": "Big Style LMG",
+      "description": "1x F55 'Shadowflux' LMG + 20x F55 LMG Magazine (150 cap) + Blueprint",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Vanduul",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "weapon_f55",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "ore_jaclium",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "weapon_tripledown_heatwave",
+      "display_name": "Hot Shot",
+      "description": "1x Tripledown 'Heatwave' Pistol + 20x Tripledown Pistol Magazine (12 Cap)",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "weapon_tripledown",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "ore_jaclium",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "harvestable_bluemoon_fungus",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "weapon_r97_crimson",
+      "display_name": "Red Fight",
+      "description": "1x R97 'Crimson Camo' Shotgun + 20x R97 Shotgun Magazine (18 cap)",
+      "tags": [
+        "Weapon",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "ore_sadaryx",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "weapon_r97",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "weapon_vendetta_snow",
+      "display_name": "Too Much Gun",
+      "description": "1x Vendetta 'Snow Camo' HMG + 20x Vendetta HMG Magazine (1000 Cap) + Blueprint",
+      "tags": [
+        "Weapon",
+        "Paint",
+        "Snow"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "weapon_vendetta",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "weapon_killshot_dominion",
+      "display_name": "Your Best Shot",
+      "description": "1x Killshot 'Dominion Camo' Rifle + 20x Killshot Rifle Magazine (45 Cap) + Blueprint",
+      "tags": [
+        "Weapon",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "weapon_killshot",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_expired_quant_canister",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "armor_strata_heatwave",
+      "display_name": "Do Lava Suit",
+      "description": "Strata Heatwave Set",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Hathor",
+        "Onyx"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ore_carinite",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-1",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-2",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "other_rcmbnt-pwl-3",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "armor_helmet_strata",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_strata",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_strata",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_strata",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_strata",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "armor_bul_h4_snow",
+      "display_name": "Heavy and Bright",
+      "description": "BUL-H4 Snow Camo Set + H4-PBF Ammo Carrier Snow Camo + Blueprints",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Snow"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_helmet_bul_h4",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_bul_h4",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_h4_pbf",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "armor_monolith_shadowflux",
+      "display_name": "Monolith Armor Very Smooth",
+      "description": "Monolith Armor Shadowflux Set + Blueprints",
+      "tags": [
+        "Armor",
+        "Paint",
+        "Vanduul",
+        "Hathor"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "armor_helmet_monolith",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_monolith",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_monolith",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_monolith",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_monolith",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_vanduul_metal",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "ore_saldynium",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "id": "armor_monde_crimson",
+      "display_name": "Red Fight Armor",
+      "description": "Monde Crimson Camo Set + Warden Backpack Crimson Camo",
+      "tags": [
+        "Armor",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "ore_sadaryx",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "armor_helmet_monde",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_torso_monde",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_arms_monde",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_legs_monde",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_backpack_warden_monde",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "armor_tailwind_dominion",
+      "display_name": "Suit Up Take Off",
+      "description": "Tailwind Flight Suit & Helmet Dominion Camo + Blueprints",
+      "tags": [
+        "Armor",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_suit_tailwind",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "armor_helmet_tailwind",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "other_expired_quant_canister",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_clipper",
+      "display_name": "Clipper Fight Now",
+      "description": "Drake Clipper Wikelo War Special + Metamaterial Test #152 blueprint",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "other_metamaterial_test_152",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_alpha_wolf",
+      "display_name": "Extra Special Wolf",
+      "description": "Kruger L-22 Alpha Wolf Wikelo War Special + Metamaterial Test #146 blueprint",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "other_metamaterial_test_146",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_guardian",
+      "display_name": "Guardian Fight Mod",
+      "description": "Mirai Guardian Wikelo War Special",
+      "tags": [
+        "Vehicle",
+        "Lazarus"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "harvestable_valakkar_pearl_aa",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "armor_helmet_ace",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "other_medal_tevarin_pristine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "vehicle_apollo_triage",
+      "display_name": "Red Fight Apollo",
+      "description": "RSI Apollo Triage Wikelo Sneak Special",
+      "tags": [
+        "Vehicle"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "favor_wikelo",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "ore_savrilium",
+          "quantity": 48
+        }
+      ]
+    },
+    {
+      "id": "other_very_hungry",
+      "display_name": "Very Hungry",
+      "description": "IAE 2951-2954 Apparel + Ascension & Red Alert Weapons/Ammo + 69x Citrus Beef Burrito + 420x Snaggle Stick",
+      "tags": [
+        "Other",
+        "Weapon",
+        "Paint"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "food_berry_blend_smoothie",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "food_ermer_ice_cream",
+          "quantity": 1
+        }
+      ]
+    }
   ]
 }
